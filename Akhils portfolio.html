@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhil Shrivastava - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-indigo-600 text-white p-6 md:p-8">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4 md:mb-0">Akhil Shrivastava</h1>
+            <nav>
+                <ul class="flex space-x-4 md:space-x-6 text-lg">
+                    <li><a href="#about" class="hover:text-indigo-200 transition-colors duration-300">About Me</a></li>
+                    <li><a href="#skills" class="hover:text-indigo-200 transition-colors duration-300">Skills</a></li>
+                    <li><a href="#education" class="hover:text-indigo-200 transition-colors duration-300">Education</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container mx-auto p-6 md:p-10">
+
+        <!-- About Me Section -->
+        <section id="about" class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8">
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
+                <!-- Profile Photo Placeholder -->
+                <!-- You can replace the placeholder image with your own photo by changing the src attribute -->
+                <div class="flex-shrink-0">
+                    <img src="https://placehold.co/150x150/d1d5db/4b5563?text=Add+Photo" alt="Akhil Shrivastava" class="profile-photo">
+                </div>
+                <!-- About Me Text -->
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">About Me</h2>
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                        An aspiring physics student with a strong interest in Astrophysics, seeking to participate in a science summer school, workshop, and internships to deepen my understanding of astrophysical phenomena and expand my practical skills. Eager to engage in hands-on learning, collaborative research, and discussions that bridge theoretical physics with space exploration.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-4">
+                        <span class="font-semibold">Contact:</span> akhilshrivastava1515@gmail.com | 7470571914
+                    </p>
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                        <span class="font-semibold">LinkedIn:</span> <a href="https://www.linkedin.com/in/akhil-shrivastava-" class="text-indigo-600 hover:underline">linkedin.com/in/akhil-shrivastava-</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Programming & Simulation Tools -->
+                <div class="p-4 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Programming & Simulation Tools</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-600">
+                        <li>Proficient in MATLAB and Python with foundational knowledge of C++.</li>
+                        <li>Skilled in using COMSOL Multiphysics for modeling physical systems and simulating optical and astrophysical phenomena.</li>
+                    </ul>
+                </div>
+                <!-- Data Analysis -->
+                <div class="p-4 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Data Analysis</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-600">
+                        <li>Experienced in analyzing solar and coronal data from instruments such as KCor, SUVI, and LASCO.</li>
+                    </ul>
+                </div>
+                <!-- Research Aptitude -->
+                <div class="p-4 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Research Aptitude</h3>
+                    <ul class="list-disc list-inside space-y-1 text-gray-600">
+                        <li>Strong ability to conduct in-depth research and critically analyze complex datasets and scientific information.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Education</h2>
+            <div class="space-y-6">
+                <!-- M.Sc. Physics -->
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 text-indigo-600 text-3xl">
+                        🎓
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-xl text-gray-900">M.Sc. Physics</h3>
+                        <p class="text-gray-700">Babasaheb Bhimrao Ambedkar University, Lucknow</p>
+                        <p class="text-gray-500">2025 | 73%</p>
+                    </div>
+                </div>
+                <!-- B.Sc. Honours Physics -->
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0 text-indigo-600 text-3xl">
+                        🎓
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-xl text-gray-900">B.Sc. Honours Physics</h3>
+                        <p class="text-gray-700">O P JINDAL UNIVERSITY, RAIGARH</p>
+                        <p class="text-gray-500">2023 | 89% (Ranked 3rd in the University Merit List)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-white p-4 text-center">
+        <div class="container mx-auto">
+            <p>&copy; 2024 Akhil Shrivastava. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
